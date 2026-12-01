@@ -9,6 +9,12 @@ navbar:
     href: about.html
   - text: License
     href: license.html
+  - text: CV
+    href: cv.html
+  - text: Cos
+    href: cos.html
+  - text: Cos2
+    href: cos2.html
 output:
   workflowr::wflow_html:
     toc: yes
